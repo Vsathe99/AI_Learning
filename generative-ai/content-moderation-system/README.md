@@ -61,8 +61,8 @@ If you're using VS Code, you can split the terminal and run both the backend and
 ![alt text](images/split-terminal.png)
 
 ```bash
-git clone https://github.com/genieincodebottle/generative-ai.git
-cd generative-ai\genai-usecases\agentic-ai\content-moderation-system\backend
+git clone https://github.com/Vsathe99/AI_Learning.git
+cd generative-ai\agentic-ai\content-moderation-system\backend
 ```
 
 **Step 2: Install Python dependencies**
