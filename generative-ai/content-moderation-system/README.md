@@ -62,7 +62,7 @@ If you're using VS Code, you can split the terminal and run both the backend and
 
 ```bash
 git clone https://github.com/Vsathe99/AI_Learning.git
-cd generative-ai\agentic-ai\content-moderation-system\backend
+cd generative-ai\content-moderation-system\backend
 ```
 
 **Step 2: Install Python dependencies**

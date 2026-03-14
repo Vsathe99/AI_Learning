@@ -81,8 +81,8 @@ This makes RAG essential for building reliable GenAI applications. As queries an
    1. Clone the repository:
 
       ```bash
-      git clone https://github.com/genieincodebottle/generative-ai.git
-      cd genai-usecases\advance-rag\rag_techniques
+      git clone https://github.com/Vsathe99/AI_Learning.git
+      cd generative-ai\advance-rag\rag_techniques
       ```
    2. Open the Project in VS Code or any code editor.
    3. Create a virtual environment by running the following command in the terminal:
@@ -120,7 +120,7 @@ This makes RAG essential for building reliable GenAI applications. As queries an
          ```
       * Get **GOOGLE_API_KEY** here -> https://aistudio.google.com/app/apikey
 
-   9. Run RAG implementations in ```genai-usecases\advance-rag\rag_techniques```
+   9. Run RAG implementations in ```generative-ai\advance-rag\rag_techniques```
    
       * [basic_rag](./rag_techniques/basic_rag.py) 
 

@@ -53,8 +53,8 @@ An <strong>Agentic Retrieval-Augmented Generation (RAG)</strong> system built wi
    2. Clone the repository:
 
       ```bash
-      git clone https://github.com/genieincodebottle/generative-ai.git
-      cd genai-usecases\advance-rag\agentic-rag
+      git clone https://github.com/Vsathe99/AI_Learning.git
+      cd generative-ai\advance-rag\agentic-rag
       ```
    3. Open the Project in VS Code or any code editor.
    4. Create a virtual environment by running the following command in the terminal:

@@ -32,8 +32,8 @@ A Multimodal RAG system that integrates text and images with Google Gemini LLMs 
    2. Clone the repository:
 
       ```bash
-      git clone https://github.com/genieincodebottle/generative-ai.git
-      cd genai-usecases\advance-rag\multimodal-rag
+      git clone https://github.com/Vsathe99/AI_Learning.git
+      cd generative-ai\advance-rag\multimodal-rag
       ```
    3. Open the Project in VS Code or any code editor.
    4. Create a virtual environment by running the following command in the terminal:
