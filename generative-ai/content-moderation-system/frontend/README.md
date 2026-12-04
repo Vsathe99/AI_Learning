@@ -70,7 +70,7 @@ frontend/
 ### Prerequisites
 
 - Node.js 18+ and npm
-- Backend server running on `http://localhost:8002`
+- Backend server running on `http://localhost:8000`
 
 ### Installation
 
@@ -204,14 +204,14 @@ Or use the quick login buttons on the login page.
 
 Backend URL can be configured in `.env`:
 ```env
-VITE_API_URL=http://localhost:8002
+VITE_API_URL=http://localhost:8000
 ```
 
 Or via Vite proxy in `vite.config.js`:
 ```js
 server: {
   proxy: {
-    '/api': 'http://localhost:8002'
+    '/api': 'http://localhost:8000'
   }
 }
 ```
@@ -331,7 +331,7 @@ server: { port: 3001 }
 ```
 
 ### API Connection Failed
-- Ensure backend is running on `http://localhost:8002`
+- Ensure backend is running on `http://localhost:8000`
 - Check `.env` for correct `VITE_API_URL`
 - Verify CORS is enabled on backend
 

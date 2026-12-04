@@ -73,15 +73,11 @@ uv pip install -r requirements.txt
 
 **Step 3: Set up your Google API Key**
 
-Create a `.env` file in the backend folder:
-```bash
-cp .env.example .env
-# Edit .env and add your API key
-```
-
-Your `.env` file should contain:
+Add your API key to `backend/.env`. Create the file if needed.
 ```env
 GOOGLE_API_KEY=your_google_gemini_api_key_here
+# Optional model override
+GEMINI_MODEL=gemini-3.6-flash
 
 # Optional: Enable ML-based toxicity detection
 USE_ML_MODELS=false  # Set to true to enable HateBERT/DistilBERT models
@@ -121,12 +117,12 @@ npm install
 npm run dev
 ```
 
-The frontend will be available at `http://localhost:5173`
+The frontend will be available at `http://localhost:3000`
 
 ### Access the Application
 
 1. **Backend API**: http://localhost:8000
-2. **Frontend**: http://localhost:5173
+2. **Frontend**: http://localhost:3000
 
 **Default Login**: After starting the frontend, you'll see a login screen with:
 - **Sign In / Register** tabs for user authentication
